@@ -39,5 +39,3 @@ npm.cmd run dev
 ## استایل و تغییرات
 
 رنگ‌ها، فونت، سایه‌ها و گرادینت‌های مشترک در `@theme` داخل `Styles/tailwind.css` تعریف شده‌اند. کلاس‌ها مستقیم روی عناصر نوشته شده‌اند. برای نمونه، `--shadow-card` با کلاس `shadow-card` روی کارت استفاده می‌شود. `dotnet build` و `dotnet publish` خروجی را در `wwwroot/css/tailwind.css` تولید می‌کنند.
-
-برای دیدن تغییرات نسبت به آخرین کامیت، در VS Code پنل **Source Control** را باز کنید یا `git diff HEAD` را اجرا کنید.
