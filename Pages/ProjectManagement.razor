@@ -1,0 +1,48 @@
+@page "/project-management"
+
+<PageTitle>مدیریت پروژه‌ها | ویرا وب ورنا</PageTitle>
+
+<section id="projects" class="grid gap-4 md:grid-cols-2">
+    <MagicBox Title="فروشگاه اینترنتی"
+              Description="طراحی و توسعهٔ فروشگاه آنلاین"
+              BadgeText="در حال انجام"
+              BadgeClass="border-primary/25 text-accent"
+              IconClass="bi bi-bag">
+        <dl class="grid gap-3 text-sm">
+            <div class="flex flex-wrap justify-between gap-x-4 gap-y-1">
+                <dt class="text-muted">کارفرما</dt>
+                <dd>شرکت برنامه‌نویسی ویرا وب ورنا</dd>
+            </div>
+            <div class="flex flex-wrap justify-between gap-x-4 gap-y-1">
+                <dt class="text-muted">مدت پروژه</dt>
+                <dd>۴۵ روز</dd>
+            </div>
+        </dl>
+        <div class="mt-5">
+            <div class="mb-2 flex justify-between gap-4 text-sm">
+                <span id="shop-progress-label" class="text-muted">پیشرفت پروژه</span>
+                <strong class="font-extrabold text-accent">۷۵٪</strong>
+            </div>
+            <div class="bg-canvas h-3 overflow-hidden rounded-full p-0.5">
+                <div class="h-full w-3/4 rounded-full bg-linear-to-l from-primary to-accent shadow-project-progress"></div>
+            </div>
+        </div>
+    </MagicBox>
+
+    <MagicBox Title="وب‌سایت شرکتی"
+              Description="طراحی وب‌سایت معرفی خدمات شرکت"
+              BadgeText="تکمیل‌شده"
+              BadgeClass="border-aqua/25 text-aqua"
+              IconClass="bi bi-window-stack">
+        <h4 class="font-extrabold mb-3 text-sm text-muted">فناوری‌های استفاده‌شده</h4>
+        <ul class="flex flex-wrap gap-2 text-sm">
+            <li class="rounded-full bg-canvas px-3 py-1" lang="en" dir="ltr">HTML</li>
+            <li class="rounded-full bg-canvas px-3 py-1" lang="en" dir="ltr">Tailwind CSS</li>
+            <li class="rounded-full bg-canvas px-3 py-1" lang="en" dir="ltr">Blazor</li>
+        </ul>
+        <p class="bg-canvas mt-4 flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-aqua">
+            <i class="bi bi-check2-circle shrink-0 text-base inline-flex items-center justify-center"></i>
+            پروژه با موفقیت تحویل داده شد.
+        </p>
+    </MagicBox>
+</section>

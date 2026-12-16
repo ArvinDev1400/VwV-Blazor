@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefaultItemExcludes>$(DefaultItemExcludes);node_modules/**</DefaultItemExcludes>
+    <OverrideHtmlAssetPlaceholders>true</OverrideHtmlAssetPlaceholders>
+    <StaticWebAssetSpaFallbackEnabled>true</StaticWebAssetSpaFallbackEnabled>
+    <WasmEnableHotReload>false</WasmEnableHotReload>
+    <EnableHotReloadInRuntimeConfigDevFile>false</EnableHotReloadInRuntimeConfigDevFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Gateway" Version="11.0.0" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <BootstrapIconFont Include="node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2;node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff" />
+    <Content Remove="wwwroot/css/tailwind.css;wwwroot/css/fonts/bootstrap-icons.woff2;wwwroot/css/fonts/bootstrap-icons.woff;wwwroot/icons/bootstrap-icons.LICENSE.txt" />
+    <Content Include="wwwroot/css/tailwind.css;wwwroot/css/fonts/bootstrap-icons.woff2;wwwroot/css/fonts/bootstrap-icons.woff;wwwroot/icons/bootstrap-icons.LICENSE.txt" Watch="false" />
+    <Watch Include="Styles/tailwind.css" />
+  </ItemGroup>
+
+  <Target Name="BuildFrontendAssets"
+          BeforeTargets="ResolveProjectStaticWebAssets"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(NoBuild)' != 'true'">
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)/node_modules/@tailwindcss/cli/package.json') or !Exists('$(MSBuildProjectDirectory)/node_modules/bootstrap-icons/font/bootstrap-icons.css')"
+           Text="وابستگی‌های رابط نصب نشده‌اند. setup.cmd یا npm ci --include=dev را در پوشهٔ پروژه اجرا کنید." />
+    <Exec Command="npm run build:css" WorkingDirectory="$(MSBuildProjectDirectory)" />
+    <Copy SourceFiles="@(BootstrapIconFont)" DestinationFolder="wwwroot/css/fonts" SkipUnchangedFiles="true">
+      <Output TaskParameter="CopiedFiles" ItemName="FileWrites" />
+    </Copy>
+    <Copy SourceFiles="node_modules/bootstrap-icons/LICENSE" DestinationFiles="wwwroot/icons/bootstrap-icons.LICENSE.txt" SkipUnchangedFiles="true">
+      <Output TaskParameter="CopiedFiles" ItemName="FileWrites" />
+    </Copy>
+    <ItemGroup>
+      <FileWrites Include="$(MSBuildProjectDirectory)/wwwroot/css/tailwind.css" />
+    </ItemGroup>
+  </Target>
+
+</Project>

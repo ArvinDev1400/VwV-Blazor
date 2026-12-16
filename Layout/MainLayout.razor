@@ -1,0 +1,50 @@
+@inherits LayoutComponentBase
+
+<div class="flex min-h-dvh flex-col lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] xl:grid-cols-[16rem_minmax(0,1fr)]">
+    <aside class="border-b border-white/8 bg-linear-to-br from-raised to-sidebar shadow-sidebar lg:sticky lg:top-0 lg:h-dvh lg:overflow-y-auto lg:border-e lg:border-b-0">
+        <NavMenu />
+    </aside>
+
+    <div class="flex min-w-0 flex-1 flex-col">
+        <header class="border-b border-white/6 bg-linear-to-b from-sidebar to-canvas">
+            <div class="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-x-4 px-4 sm:px-7 lg:px-9">
+                <span class="flex items-center gap-2.5 text-sm text-muted">
+                    <i class="bi bi-grid-1x2 text-base text-primary inline-flex items-center justify-center"></i>
+                    میز کار آموزشی
+                </span>
+                <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 border-transparent text-sm text-muted hover:bg-raised hover:text-accent"
+                   href="https://learn.microsoft.com/aspnet/core/" target="_blank" rel="noopener">
+                    مستندات دوره
+                    <i class="bi bi-box-arrow-up-left text-xs inline-flex items-center justify-center"></i>
+                </a>
+            </div>
+        </header>
+
+        <main id="main-content" tabindex="-1" class="mx-auto w-full max-w-7xl flex-1 px-4 py-6 outline-none sm:px-7 sm:py-8 lg:px-9">
+            @Body
+        </main>
+
+        <footer class="border-t border-white/8 bg-sidebar">
+            <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-3 text-sm sm:px-7 lg:px-9">
+                <p class="text-muted">تهیه و توسعه توسط <strong class="font-extrabold text-ink">ویرا وب ورنا</strong></p>
+                <div class="flex flex-wrap items-center gap-x-5">
+                    <a class="inline-flex min-h-11 items-center gap-2 rounded text-accent hover:underline"
+                       href="tel:+989027116161" aria-label="تلفن ثبت‌نام و مشاورهٔ آموزشی 0902 711 6161">
+                        <bdi dir="ltr">0902 711 6161</bdi>
+                        <i class="bi bi-telephone inline-flex items-center justify-center"></i>
+                    </a>
+                    <a class="inline-flex min-h-11 items-center gap-2 rounded text-accent hover:underline"
+                       href="tel:+989171905513" aria-label="تلفن فروش، پشتیبانی و مشاورهٔ پروژه 0917 190 5513">
+                        <bdi dir="ltr">0917 190 5513</bdi>
+                        <i class="bi bi-telephone inline-flex items-center justify-center"></i>
+                    </a>
+                    <a class="inline-flex min-h-11 items-center gap-2 rounded text-aqua hover:underline"
+                       href="https://virawebvorna.ir/">
+                        <bdi lang="en" dir="ltr">virawebvorna.ir</bdi>
+                        <i class="bi bi-globe inline-flex items-center justify-center"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</div>

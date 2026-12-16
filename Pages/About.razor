@@ -1,0 +1,113 @@
+@page "/about"
+
+<PageTitle>درباره ما | ویرا وب ورنا</PageTitle>
+
+<section class="grid rounded-3xl border border-white/8 bg-ecosystem shadow-ecosystem lg:grid-cols-[1.15fr_1fr]">
+    <div class="flex flex-col items-start justify-center px-6 pt-8 pb-4 sm:px-9 sm:pt-10 lg:py-12">
+        <h1 id="about-title" class="font-extrabold text-4xl sm:text-5xl xl:text-6xl">درباره ما</h1>
+        <p class="mt-4 max-w-lg text-muted">
+            ویرا مجموعه‌ای از راهکارهای تخصصی در توسعهٔ نرم‌افزار، مدیریت کسب‌وکار و آموزش برنامه‌نویسی است.
+            با شناخت نیازهای واقعی، راهکارهای کاربردی می‌سازیم و با آموزش عملی و پشتیبانی بلندمدت به رشد تیم‌ها و سازمان‌ها کمک می‌کنیم.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#vira-services" class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 border-accent/55 bg-linear-to-br from-accent to-primary text-slate-950 hover:brightness-110">
+                <i class="bi bi-layers text-base inline-flex items-center justify-center"></i>
+                آشنایی با بخش‌های ویرا
+            </a>
+            <a href="https://virawebvorna.ir/about-us" class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 border-transparent text-sm text-accent hover:bg-raised">
+                معرفی در سایت ویرا
+                <i class="bi bi-box-arrow-up-left inline-flex items-center justify-center"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="grid place-items-center px-6 py-8 sm:py-10">
+        <div class="relative isolate aspect-square w-full max-w-56 rounded-full bg-dial shadow-dial sm:max-w-64 xl:max-w-72">
+            <div class="absolute inset-dial-track rounded-full drop-shadow-dial-track">
+                <div class="absolute inset-0 rounded-full bg-dial-track mask-(--mask-dial-track)"></div>
+            </div>
+            <div class="absolute inset-dial-track z-10 rotate-75">
+                <span class="absolute left-1/2 top-0.75 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-3 border-ink bg-primary shadow-dial-marker"></span>
+            </div>
+            <div class="absolute inset-dial-ticks rounded-full bg-dial-ticks mask-(--mask-dial-ticks)"></div>
+            <div class="absolute inset-dial-face grid content-center justify-items-center gap-1.5 rounded-full border border-accent/25 bg-dial-face text-center shadow-dial-face">
+                <i class="bi bi-diagram-3 text-lg text-aqua inline-flex items-center justify-center"></i>
+                <span class="text-4xl font-extrabold text-ink sm:text-5xl">۳</span>
+                <span class="text-xs text-muted sm:text-sm">بخش تخصصی</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="vira-services" class="mt-8 scroll-mt-6">
+    <h2 id="services-title" class="font-extrabold mb-4 text-xl sm:text-2xl">بخش‌های ویرا</h2>
+
+    <div class="grid gap-4 md:grid-cols-3">
+        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card border-t-2 border-t-violet-400 p-5 sm:p-6">
+            <div class="flex items-center gap-3">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl text-violet-300"><i class="bi bi-people drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                <h3 class="font-extrabold text-lg">ویرا دسک</h3>
+            </div>
+            <p class="mt-3 text-sm text-muted">مدیریت ارتباط با مشتری، فروش و فرایندهای کسب‌وکار.</p>
+        </article>
+
+        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card border-t-2 border-t-cyan-400 p-5 sm:p-6">
+            <div class="flex items-center gap-3">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl text-cyan-300"><i class="bi bi-mortarboard drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                <h3 class="font-extrabold text-lg">ویرا لرن</h3>
+            </div>
+            <p class="mt-3 text-sm text-muted">آموزش عملی برنامه‌نویسی و توسعهٔ نرم‌افزار.</p>
+        </article>
+
+        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card border-t-2 border-t-amber-400 p-5 sm:p-6">
+            <div class="flex items-center gap-3">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl text-amber-300"><i class="bi bi-code-slash drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                <h3 class="font-extrabold text-lg">ویرا تک</h3>
+            </div>
+            <p class="mt-3 text-sm text-muted">طراحی و اجرای پروژه‌ها و راهکارهای توسعهٔ نرم‌افزار.</p>
+        </article>
+    </div>
+</section>
+
+<section id="contact" class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card mt-8 p-5 sm:p-6">
+    <div class="flex items-center gap-3">
+        <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl text-aqua"><i class="bi bi-telephone drop-shadow-icon inline-flex items-center justify-center"></i></span>
+        <h2 id="contact-title" class="font-extrabold text-xl sm:text-2xl">راه‌های ارتباطی</h2>
+    </div>
+
+    <address class="mt-4 not-italic">
+        <dl class="grid divide-y divide-white/8 text-sm">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-2">
+                <dt class="text-muted">ثبت‌نام و مشاورهٔ آموزشی</dt>
+                <dd>
+                    <a class="inline-flex min-h-11 items-center rounded text-accent hover:underline"
+                       href="tel:+989027116161" dir="ltr">0902 711 6161</a>
+                </dd>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-2">
+                <dt class="text-muted">فروش، پشتیبانی و مشاورهٔ پروژه</dt>
+                <dd>
+                    <a class="inline-flex min-h-11 items-center rounded text-accent hover:underline"
+                       href="tel:+989171905513" dir="ltr">0917 190 5513</a>
+                </dd>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
+                <dt class="text-muted">نشانی</dt>
+                <dd class="">فارس، جهرم، فرصت شمالی، کوچهٔ ۱۰</dd>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 pt-2">
+                <dt class="text-muted">وب‌سایت</dt>
+                <dd>
+                    <a class="inline-flex min-h-11 items-center rounded text-accent hover:underline"
+                       href="https://virawebvorna.ir/" lang="en" dir="ltr">virawebvorna.ir</a>
+                </dd>
+            </div>
+        </dl>
+    </address>
+
+    <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 bg-canvas mt-4 border-aqua/25 text-sm text-aqua hover:brightness-125"
+       href="https://virawebvorna.ir/contact-us">
+        صفحهٔ تماس با ما
+        <i class="bi bi-box-arrow-up-left inline-flex items-center justify-center"></i>
+    </a>
+</section>

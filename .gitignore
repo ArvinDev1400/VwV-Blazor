@@ -1,0 +1,10 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+node_modules/
+/wwwroot/css/tailwind.css
+/wwwroot/css/fonts/bootstrap-icons.woff
+/wwwroot/css/fonts/bootstrap-icons.woff2
+/wwwroot/icons/bootstrap-icons.LICENSE.txt

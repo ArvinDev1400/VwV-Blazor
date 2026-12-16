@@ -1,0 +1,195 @@
+@page "/projects"
+
+<PageTitle>نمونه‌کارها | ویرا وب ورنا</PageTitle>
+
+<section class="grid grid-cols-1 gap-5 md:grid-cols-2">
+    <!-- Project Card 1 -->
+    <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-lime-400">
+        <!-- Preview -->
+        <div class="grid min-h-44 place-items-center overflow-hidden bg-linear-to-br from-green-900 via-lime-950 to-canvas p-5 sm:min-h-52">
+            <div class="w-full max-w-64 rounded-2xl border border-lime-400/40 bg-canvas/90 p-3 shadow-xl shadow-lime-500/20">
+                <div class="flex items-center justify-between gap-2 border-b border-lime-400/20 pb-2 text-sm text-lime-200">
+                    <span>ویترین فروشگاه</span>
+                    <i class="bi bi-bag inline-flex items-center justify-center"></i>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-2">
+                    <span class="grid h-14 place-items-center rounded-lg bg-lime-400/15 text-2xl text-lime-300"><i class="bi bi-lamp inline-flex items-center justify-center"></i></span>
+                    <span class="grid h-14 place-items-center rounded-lg bg-lime-400/15 text-2xl text-lime-300"><i class="bi bi-cup-hot inline-flex items-center justify-center"></i></span>
+                    <span class="grid h-14 place-items-center rounded-lg bg-lime-400/15 text-2xl text-lime-300"><i class="bi bi-gift inline-flex items-center justify-center"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-lime-400/15 px-3 py-1 text-lime-200">در حال توسعه</span>
+                <span class="rounded-full border border-white/10 px-3 py-1 text-muted">تجارت الکترونیک</span>
+            </div>
+            <h2 class="font-extrabold flex items-center gap-3 text-xl">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base text-lime-300"><i class="bi bi-bag drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                فروشگاه اینترنتی آبان
+            </h2>
+            <p class="text-sm text-muted">فروشگاه لوازم خانه با دسته‌بندی محصولات و مسیر سادهٔ ثبت سفارش.</p>
+            <!-- Project details -->
+            <div class="mt-auto border-t border-white/10 pt-4">
+                <dl class="grid grid-cols-2 gap-3 text-sm">
+                    <div class="bg-canvas rounded-xl px-3 py-2">
+                        <dt class="text-muted">کارفرمای نمونه</dt>
+                        <dd class="mt-1">فروشگاه آبان</dd>
+                    </div>
+                    <div class="bg-canvas rounded-xl px-3 py-2">
+                        <dt class="text-muted">مدت اجرا</dt>
+                        <dd class="mt-1">۴۵ روز</dd>
+                    </div>
+                </dl>
+                <p class="mt-4 mb-2 flex flex-wrap justify-between gap-2 text-sm">
+                    <span id="store-progress">پیشرفت اجرا</span>
+                    <strong class="font-extrabold text-lime-200">۷۵٪</strong>
+                </p>
+                <div class="bg-canvas h-2.5 overflow-hidden rounded-full p-0.5">
+                    <div class="h-full w-3/4 rounded-full bg-linear-to-l from-lime-300 to-green-400"></div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Project Card 2 -->
+    <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-violet-400">
+        <!-- Preview -->
+        <div class="grid min-h-44 place-items-center overflow-hidden bg-linear-to-br from-violet-900 via-indigo-950 to-canvas p-5 sm:min-h-52">
+            <div class="w-full max-w-64 rounded-2xl border border-violet-400/40 bg-canvas/90 p-3 shadow-xl shadow-violet-500/25">
+                <div class="flex items-center justify-between gap-2 border-b border-violet-400/20 pb-2 text-sm text-violet-200">
+                    <span>پروندهٔ مشتریان</span>
+                    <i class="bi bi-person-lines-fill inline-flex items-center justify-center"></i>
+                </div>
+                <div class="mt-3 grid gap-2 text-xs">
+                    <div class="flex items-center gap-2 rounded-lg bg-violet-400/15 px-2 py-2">
+                        <i class="bi bi-person-circle text-violet-300 inline-flex items-center justify-center"></i>
+                        <span>درخواست جدید</span>
+                        <span class="ms-auto size-2 rounded-full bg-violet-300"></span>
+                    </div>
+                    <div class="flex items-center gap-2 rounded-lg bg-violet-400/15 px-2 py-2">
+                        <i class="bi bi-person-circle text-violet-300 inline-flex items-center justify-center"></i>
+                        <span>پیگیری فروش</span>
+                        <span class="ms-auto size-2 rounded-full bg-amber-300"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-violet-400/15 px-3 py-1 text-violet-200">در مرحلهٔ آزمون</span>
+                <span class="rounded-full border border-white/10 px-3 py-1 text-muted">نرم‌افزار سازمانی</span>
+            </div>
+            <h2 class="font-extrabold flex items-center gap-3 text-xl">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base text-violet-300"><i class="bi bi-people drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                نرم‌افزار مدیریت مشتریان هم‌مسیر
+            </h2>
+            <p class="text-sm text-muted">یک <bdi lang="en">CRM</bdi> با پروندهٔ مشترک مشتری برای تیم‌های فروش و پشتیبانی.</p>
+            <!-- Project details -->
+            <div class="mt-auto border-t border-white/10 pt-4">
+                <ul class="flex flex-wrap gap-2 text-xs">
+                    <li class="rounded-full border border-violet-400/25 px-3 py-1 text-violet-200" lang="en" dir="ltr">Blazor</li>
+                    <li class="rounded-full border border-violet-400/25 px-3 py-1 text-violet-200" lang="en" dir="ltr">.NET</li>
+                    <li class="rounded-full border border-violet-400/25 px-3 py-1 text-violet-200" lang="en" dir="ltr">SQL Server</li>
+                </ul>
+                <ul class="mt-3 list-inside list-disc space-y-1 text-sm marker:text-violet-300">
+                    <li>ثبت سوابق تماس و درخواست‌های مشتری</li>
+                    <li>پیگیری فرصت‌های فروش و کارهای معوق</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <!-- Project Card 3 -->
+    <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-cyan-400">
+        <!-- Preview -->
+        <div class="grid min-h-44 place-items-center overflow-hidden bg-linear-to-br from-blue-900 via-cyan-950 to-canvas p-5 sm:min-h-52">
+            <div class="w-full max-w-64 rounded-2xl border border-cyan-400/40 bg-canvas/90 p-3 shadow-xl shadow-cyan-500/25">
+                <div class="flex items-center justify-between gap-2 border-b border-cyan-400/20 pb-2 text-sm text-cyan-200">
+                    <span>مسیر یادگیری</span>
+                    <i class="bi bi-mortarboard inline-flex items-center justify-center"></i>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-2">
+                    <span class="col-span-2 grid h-14 place-items-center rounded-lg bg-cyan-400/15 text-2xl text-cyan-300"><i class="bi bi-play-circle inline-flex items-center justify-center"></i></span>
+                    <div class="grid grid-rows-2 gap-2 text-center text-cyan-300">
+                        <span class="rounded-lg bg-cyan-400/15"><i class="bi bi-check2 inline-flex items-center justify-center"></i></span>
+                        <span class="rounded-lg bg-cyan-400/15"><i class="bi bi-book inline-flex items-center justify-center"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-cyan-400/15 px-3 py-1 text-cyan-200">تحویل‌شده</span>
+                <span class="rounded-full border border-white/10 px-3 py-1 text-muted">آموزش آنلاین</span>
+            </div>
+            <h2 class="font-extrabold flex items-center gap-3 text-xl">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base text-cyan-300"><i class="bi bi-mortarboard drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                وب‌سایت آکادمی سپید
+            </h2>
+            <p class="text-sm text-muted">وب‌سایتی که دوره‌ها، مسیرهای یادگیری و منابع آکادمی را معرفی می‌کند.</p>
+            <!-- Project details -->
+            <div class="mt-auto border-t border-white/10 pt-4">
+                <h3 class="font-extrabold mb-3 text-sm text-cyan-200">۴ بخش اصلی</h3>
+                <ul class="grid grid-cols-2 gap-2 text-sm">
+                    <li class="bg-canvas flex items-center gap-2 rounded-xl px-2 py-2"><i class="bi bi-play-btn text-cyan-300 inline-flex items-center justify-center"></i> فهرست دوره‌ها</li>
+                    <li class="bg-canvas flex items-center gap-2 rounded-xl px-2 py-2"><i class="bi bi-diagram-2 text-cyan-300 inline-flex items-center justify-center"></i> مسیر یادگیری</li>
+                    <li class="bg-canvas flex items-center gap-2 rounded-xl px-2 py-2"><i class="bi bi-person-badge text-cyan-300 inline-flex items-center justify-center"></i> معرفی مدرس‌ها</li>
+                    <li class="bg-canvas flex items-center gap-2 rounded-xl px-2 py-2"><i class="bi bi-book text-cyan-300 inline-flex items-center justify-center"></i> منابع آموزشی</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <!-- Project Card 4 -->
+    <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-orange-400">
+        <!-- Preview -->
+        <div class="grid min-h-44 place-items-center overflow-hidden bg-linear-to-br from-red-950 via-orange-950 to-canvas p-5 sm:min-h-52">
+            <div class="w-full max-w-64 rounded-2xl border border-orange-400/40 bg-canvas/90 p-3 shadow-xl shadow-orange-500/25">
+                <div class="flex items-center justify-between gap-2 border-b border-orange-400/20 pb-2 text-sm text-orange-200">
+                    <span>نمای عملکرد</span>
+                    <i class="bi bi-bar-chart inline-flex items-center justify-center"></i>
+                </div>
+                <div class="mt-3 grid h-14 grid-cols-6 items-end gap-2">
+                    <span class="h-1/3 rounded-t bg-linear-to-t from-orange-800 to-orange-300"></span>
+                    <span class="h-1/2 rounded-t bg-linear-to-t from-orange-800 to-orange-300"></span>
+                    <span class="h-2/5 rounded-t bg-linear-to-t from-orange-800 to-orange-300"></span>
+                    <span class="h-2/3 rounded-t bg-linear-to-t from-orange-800 to-orange-300"></span>
+                    <span class="h-3/4 rounded-t bg-linear-to-t from-orange-800 to-orange-300"></span>
+                    <span class="h-full rounded-t bg-linear-to-t from-orange-800 to-amber-300"></span>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full bg-orange-400/15 px-3 py-1 text-orange-200">تکمیل‌شده</span>
+                <span class="rounded-full border border-white/10 px-3 py-1 text-muted">تحلیل عملکرد</span>
+            </div>
+            <h2 class="font-extrabold flex items-center gap-3 text-xl">
+                <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base text-orange-300"><i class="bi bi-speedometer2 drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                داشبورد مدیریت تراز
+            </h2>
+            <p class="text-sm text-muted">نمای خلاصهٔ عملکرد واحدها با دسترسی متمرکز به گزارش‌های مدیریتی.</p>
+            <!-- Project details -->
+            <div class="mt-auto border-t border-white/10 pt-4">
+                <dl class="grid grid-cols-3 gap-2">
+                    <div class="bg-canvas rounded-xl px-2 py-2 text-center">
+                        <dt class="text-xs text-muted">شاخص</dt>
+                        <dd class="text-lg font-extrabold text-orange-200">۱۲</dd>
+                    </div>
+                    <div class="bg-canvas rounded-xl px-2 py-2 text-center">
+                        <dt class="text-xs text-muted">واحد</dt>
+                        <dd class="text-lg font-extrabold text-orange-200">۴</dd>
+                    </div>
+                    <div class="bg-canvas rounded-xl px-2 py-2 text-center">
+                        <dt class="text-xs text-muted">گزارش</dt>
+                        <dd class="text-lg font-extrabold text-orange-200">۸</dd>
+                    </div>
+                </dl>
+                <p class="mt-3 flex items-center gap-2 text-sm text-orange-200">
+                    <i class="bi bi-check2-circle inline-flex items-center justify-center"></i> همهٔ بخش‌ها تحویل داده شده‌اند.
+                </p>
+            </div>
+        </div>
+    </article>
+</section>

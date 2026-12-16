@@ -1,0 +1,35 @@
+<article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex flex-col gap-4 p-5 sm:p-6">
+    <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="flex min-w-0 items-center gap-3">
+            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl text-primary"><i class="@IconClass drop-shadow-icon inline-flex items-center justify-center"></i></span>
+            <h3 class="font-extrabold text-lg sm:text-xl">@Title</h3>
+        </div>
+        <span class="bg-canvas rounded-full border px-2.5 py-1 text-xs @BadgeClass">@BadgeText</span>
+    </div>
+
+    <p class="text-sm text-muted">@Description</p>
+
+    <div class="border-t border-white/8 pt-4">
+        @ChildContent
+    </div>
+</article>
+
+@code {
+    [Parameter]
+    public string Title { get; set; } = "";
+
+    [Parameter]
+    public string Description { get; set; } = "";
+
+    [Parameter]
+    public string BadgeText { get; set; } = "";
+
+    [Parameter]
+    public string BadgeClass { get; set; } = "";
+
+    [Parameter]
+    public string IconClass { get; set; } = "bi bi-window";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+}

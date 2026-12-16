@@ -1,0 +1,13 @@
+{
+  "name": "blazor-starter",
+  "private": true,
+  "scripts": {
+    "dev": "node ./scripts/dev.mjs",
+    "build:css": "tailwindcss -i ./Styles/tailwind.css -o ./wwwroot/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "bootstrap-icons": "1.13.2",
+    "tailwindcss": "4.3.5"
+  }
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss" source(none);
+@import "bootstrap-icons/font/bootstrap-icons.css" layer(components);
+
+@source "../App.razor";
+@source "../Component";
+@source "../Layout";
+@source "../Pages";
+@source "../wwwroot/index.html";
+
+@font-face {
+    font-family: "AzarMehr";
+    src: url("../AzarMehr/AzarMehr-DS1-FD-Medium.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "AzarMehr";
+    src: url("../AzarMehr/AzarMehr-DS3-FD-ExtraBold.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+}
+
+@theme {
+    --font-azarmehr: "AzarMehr", Tahoma, sans-serif;
+    --color-canvas: #161821;
+    --color-sidebar: #1b1e28;
+    --color-panel: #20232e;
+    --color-raised: #2b2f3d;
+    --color-line: #3a3f51;
+    --color-ink: #f3f3fb;
+    --color-muted: #b4b8cb;
+    --color-accent: #d7c8ff;
+    --color-primary: #a68aff;
+    --color-aqua: #80deef;
+
+    --shadow-card: inset 1px 1px 2px #e0e5ff19, inset -2px -3px 5px #090a1452,
+        -3px -3px 12px #b8c5ff08, 8px 12px 23px #08091087;
+    --shadow-icon: inset 1px 1px 2px #ffffff19, inset -1px -1px 2px #0000004a, 4px 6px 11px #00000069;
+    --shadow-active-icon: inset 1px 1px 2px #d7c8ff66, 0 0 14px #a68aff50;
+    --drop-shadow-icon: 0 0 6px color-mix(in oklab, currentColor 30%, transparent);
+    --shadow-sidebar: inset 1px 1px 1px #ffffff0d, 5px 0 20px #0000002b;
+    --shadow-project-progress: inset 0 1px 1px #ffffff50, 0 0 8px #a68aff72;
+
+    --background-image-ecosystem: radial-gradient(ellipse at 18% 20%, #41465c70, transparent 57%),
+        linear-gradient(145deg, var(--color-raised), var(--color-panel) 65%);
+    --shadow-ecosystem: inset 2px 2px 3px #d5deff22, inset -3px -4px 8px #0e101980, 8px 14px 26px #090a12a0;
+    --background-image-dial: linear-gradient(145deg, #12141e 8%, #1c1f2c 60%, #373c50);
+    --shadow-dial: inset 7px 9px 16px #080911c9, inset -4px -6px 12px #b2baff1c,
+        0 1px 2px #d6dcff30, 0 12px 24px #0b0c1666;
+    --background-image-dial-track: conic-gradient(from 285deg, #674cc4 0deg, var(--color-primary) 105deg,
+        #f2ebff 150deg, #11131e 150deg 300deg, transparent 300deg);
+    --mask-dial-track: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
+    --drop-shadow-dial-track: 0 0 7px #a68aff75;
+    --shadow-dial-marker: 0 0 9px #eee6ff, 0 0 22px 4px #986dffac;
+    --background-image-dial-ticks: repeating-conic-gradient(#c3c6e99e 0deg 0.8deg, transparent 0.8deg 5deg);
+    --mask-dial-ticks: radial-gradient(farthest-side, transparent 92%, #000 93%, #000 99%, transparent);
+    --background-image-dial-face: radial-gradient(circle at 23% 12%, #323749, #1b1e2a 76%);
+    --shadow-dial-face: inset 1px 1px 2px #c9caff3b, inset -3px -4px 6px #10121a80, 0 9px 16px #090a13a6;
+
+    --spacing-dial-track: 8%;
+    --spacing-dial-ticks: 14%;
+    --spacing-dial-face: 20%;
+}
