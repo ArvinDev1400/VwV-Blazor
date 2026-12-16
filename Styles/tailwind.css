@@ -8,23 +8,15 @@
 @source "../wwwroot/index.html";
 
 @font-face {
-    font-family: "AzarMehr";
-    src: url("../AzarMehr/AzarMehr-DS1-FD-Medium.woff2") format("woff2");
+    font-family: "Vazirmatn";
+    src: url("../fonts/vazirmatn/Vazirmatn.woff2") format("woff2");
     font-style: normal;
-    font-weight: 500;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "AzarMehr";
-    src: url("../AzarMehr/AzarMehr-DS3-FD-ExtraBold.woff2") format("woff2");
-    font-style: normal;
-    font-weight: 800;
+    font-weight: 100 900;
     font-display: swap;
 }
 
 @theme {
-    --font-azarmehr: "AzarMehr", Tahoma, sans-serif;
+    --font-vazirmatn: "Vazirmatn", Tahoma, sans-serif;
     --color-canvas: #161821;
     --color-sidebar: #1b1e28;
     --color-panel: #20232e;

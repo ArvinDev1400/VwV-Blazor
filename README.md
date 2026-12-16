@@ -15,13 +15,13 @@ npm.cmd run dev
 
 در VS Code، بخش **Extensions** را باز و `@recommended` را جست‌وجو کنید. افزونه‌های **C# Dev Kit** و **Tailwind CSS IntelliSense** برای صفحه‌های Razor معرفی شده‌اند.
 
-## فونت آذرمهر
+## فونت وزیرمتن
 
-کلاس `font-azarmehr` روی `body` در `wwwroot/index.html` قرار دارد و فونت پیش‌فرض همهٔ صفحه‌هاست. می‌توانید همین کلاس را روی هر عنصر هم بنویسید. `font-medium` وزن متن و `font-extrabold` وزن عنوان‌هاست.
+کلاس `font-vazirmatn` روی `body` در `wwwroot/index.html` قرار دارد و فونت پیش‌فرض همهٔ صفحه‌هاست. نسخهٔ متغیر [وزیرمتن](https://github.com/rastikerdar/vazirmatn/tree/v33.003) در `wwwroot/fonts/vazirmatn` قرار دارد و وزن‌های ۱۰۰ تا ۹۰۰ را پوشش می‌دهد. `font-medium` وزن متن و `font-extrabold` وزن عنوان‌هاست.
 
 ```razor
-<h1 class="font-azarmehr font-extrabold text-3xl">عنوان صفحه</h1>
-<p class="font-azarmehr font-medium">متن نمونه</p>
+<h1 class="font-vazirmatn font-extrabold text-3xl">عنوان صفحه</h1>
+<p class="font-vazirmatn font-medium">متن نمونه</p>
 ```
 
 ## آیکن‌های Bootstrap Icons
