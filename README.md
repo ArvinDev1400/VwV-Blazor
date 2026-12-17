@@ -8,6 +8,9 @@
 
 ```powershell
 .\setup.cmd
+```
+
+```powershell
 npm.cmd run dev
 ```
 
