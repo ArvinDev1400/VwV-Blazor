@@ -1,58 +1,93 @@
 <div class="group/nav flex flex-col lg:min-h-full">
-    <div class="flex items-center justify-between gap-4 px-4 py-3 sm:px-7 lg:border-b lg:border-white/7 lg:px-5 lg:py-5">
+    <div
+        class="flex items-center justify-between gap-4 px-4 py-3 sm:px-7 lg:border-b lg:border-white/7 lg:px-5 lg:py-5">
         <a class="flex min-h-11 min-w-0 items-center gap-3 rounded-lg" href="/" @onclick="CloseNavMenu">
             <img class="size-12 shrink-0 rounded-full bg-canvas" src="logo.webp" alt="" />
             <span class="font-extrabold text-ink">ویرا وب ورنا</span>
         </a>
-        <button class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl group cursor-pointer text-ink transition-colors hover:text-accent lg:hidden"
-                type="button" aria-label="منوی پیمایش" aria-controls="main-navigation"
-                aria-expanded="@navMenuOpen.ToString().ToLowerInvariant()" @onclick="ToggleNavMenu">
-            <i class="bi bi-list group-aria-expanded:hidden drop-shadow-icon inline-flex items-center justify-center"></i>
-            <i class="bi bi-x-lg drop-shadow-icon hidden group-aria-expanded:inline-flex items-center justify-center"></i>
+        <button
+            class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-11 text-xl group cursor-pointer text-ink transition-colors hover:text-accent lg:hidden"
+            type="button" aria-label="منوی پیمایش" aria-controls="main-navigation"
+            aria-expanded="@navMenuOpen.ToString().ToLowerInvariant()" @onclick="ToggleNavMenu">
+            <i
+            class="bi bi-list group-aria-expanded:hidden drop-shadow-icon inline-flex items-center justify-center"></i>
+            <i
+            class="bi bi-x-lg drop-shadow-icon hidden group-aria-expanded:inline-flex items-center justify-center"></i>
         </button>
     </div>
 
     <nav id="main-navigation" aria-label="پیمایش اصلی"
          class="hidden gap-2 px-4 pb-4 text-muted group-has-aria-expanded/nav:grid sm:px-7 lg:grid lg:px-4 lg:py-5">
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-house-door drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            صفحهٔ اصلی
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/projects" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-collection drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            نمونه‌کارها
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/team" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-people drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            اعضای تیم
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/blog" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-journal-text drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            مقالات
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/pricing" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-tags drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            پلن‌های خدمات
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/project-management" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-kanban drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            مدیریت پروژه‌ها
-        </NavLink>
-        <NavLink class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink" ActiveClass="active bg-canvas text-accent" href="/about" @onclick="CloseNavMenu">
-            <span class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i class="bi bi-info-circle drop-shadow-icon inline-flex items-center justify-center"></i></span>
-            درباره ما
-        </NavLink>
-    </nav>
+        <NavLink
+            class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+            ActiveClass="active bg-canvas text-accent" href="/" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
+            <span
+                class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                class="bi bi-house-door drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                صفحهٔ اصلی
+            </NavLink>
+            <NavLink
+                class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                ActiveClass="active bg-canvas bg-red-500 text-accent " href="/projects"
+                 Match="NavLinkMatch.All"
+                @onclick="CloseNavMenu">
+                <span
+                    class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                    class="bi bi-collection drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                    نمونه‌کارها
+                </NavLink>
+                <NavLink
+                    class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                    ActiveClass="active bg-canvas text-accent" href="/team" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
+                    <span
+                        class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                        class="bi bi-people drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                        اعضای تیم
+                    </NavLink>
+                    <NavLink
+                        class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                        ActiveClass="active bg-canvas text-accent" href="/blog" @onclick="CloseNavMenu">
+                        <span
+                            class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                            class="bi bi-journal-text drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                            مقالات
+                        </NavLink>
+                        <NavLink
+                            class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                            ActiveClass="active bg-canvas text-accent" href="/pricing" Match="NavLinkMatch.All" @onclick="CloseNavMenu">
+                            <span
+                                class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                                class="bi bi-tags drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                                پلن‌های خدمات
+                            </NavLink>
+                            <NavLink
+                                class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                                ActiveClass="active bg-canvas text-accent" href="/project-management" Match="NavLinkMatch.All"
+                                @onclick="CloseNavMenu">
+                                <span
+                                    class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                                    class="bi bi-kanban drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                                    مدیریت پروژه‌ها
+                                </NavLink>
+                                <NavLink
+                                    class="group flex min-h-13 items-center gap-3 rounded-full px-3 py-1.5 text-sm not-[.active]:hover:bg-raised not-[.active]:hover:text-ink"
+                                    ActiveClass="active bg-canvas text-accent" href="/about" @onclick="CloseNavMenu">
+                                    <span
+                                        class="grid shrink-0 place-items-center rounded-full bg-linear-to-br from-raised to-panel shadow-icon size-9 text-base group-[.active]:from-primary/35 group-[.active]:text-accent group-[.active]:shadow-active-icon"><i
+                                        class="bi bi-info-circle drop-shadow-icon inline-flex items-center justify-center"></i></span>
+                                        درباره ما
+                                    </NavLink>
+                                </nav>
 
-    <div class="mt-auto hidden p-4 lg:block">
-        <div class="bg-canvas flex items-center gap-3 rounded-2xl p-3">
-            <i class="bi bi-code-slash shrink-0 text-xl text-primary inline-flex items-center justify-center"></i>
-            <p class="text-xs whitespace-nowrap text-muted">
-                دورهٔ آموزشی <bdi class="text-sm text-ink" lang="en" dir="ltr">Blazor</bdi>
-            </p>
-        </div>
-    </div>
-</div>
+                                <div class="mt-auto hidden p-4 lg:block">
+                                    <div class="bg-canvas flex items-center gap-3 rounded-2xl p-3">
+                                        <i class="bi bi-code-slash shrink-0 text-xl text-primary inline-flex items-center justify-center"></i>
+                                        <p class="text-xs whitespace-nowrap text-muted">
+                                            دورهٔ آموزشی <bdi class="text-sm text-ink" lang="en" dir="ltr">Blazor</bdi>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
 
 @code {
     private bool navMenuOpen;

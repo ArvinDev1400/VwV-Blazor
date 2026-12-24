@@ -1,0 +1,32 @@
+<article
+    class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-cyan-300/60">
+    <div class="flex flex-1 flex-col gap-3 p-5">
+        <div class="flex min-h-12 items-center gap-3">
+            @Icon
+            <h3 class="font-extrabold text-lg">
+                @Title
+            </h3>
+        </div>
+        <p class="text-sm text-muted">
+            @Description
+        </p>
+        <div class="mt-auto border-t border-white/10 pt-3">
+            @Body
+        </div>
+    </div>
+</article>
+
+
+@code {
+    [Parameter]
+    public string Title { get; set; }
+
+    [Parameter]
+    public string Description { get; set; }
+
+    [Parameter]
+    public RenderFragment Icon { get; set; }
+
+    [Parameter]
+    public RenderFragment Body { get; set; }
+}

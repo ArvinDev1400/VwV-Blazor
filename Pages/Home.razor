@@ -3,9 +3,11 @@
 <PageTitle>صفحهٔ اصلی | ویرا وب ورنا</PageTitle>
 
 <!-- Landing / Hero -->
-<section class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card grid items-center gap-8 p-5 sm:p-8 lg:grid-cols-2 xl:p-10">
+<section
+    class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card grid items-center gap-8 p-5 sm:p-8 lg:grid-cols-2 xl:p-10">
     <div class="min-w-0">
-        <p class="inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1 text-sm text-cyan-200">
+        <p
+            class="inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1 text-sm text-cyan-200">
             <i class="bi bi-code-square inline-flex items-center justify-center"></i>
             شرکت نرم‌افزاری ویرا وب ورنا
         </p>
@@ -16,10 +18,12 @@
             وب‌سایت، نرم‌افزار سازمانی و تجربهٔ کاربری را بر اساس نیاز کاربران و فرایندهای کسب‌وکار شما طراحی می‌کنیم.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
-            <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 border-accent/55 bg-linear-to-br from-accent to-primary text-slate-950 hover:brightness-110" href="/projects">
+            <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 border-accent/55 bg-linear-to-br from-accent to-primary text-slate-950 hover:brightness-110"
+               href="/projects">
                 نمونه‌کارها <i class="bi bi-arrow-left inline-flex items-center justify-center"></i>
             </a>
-            <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 bg-canvas border-cyan-300/25 text-cyan-200 hover:border-cyan-300/65" href="#services">
+            <a class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 bg-canvas border-cyan-300/25 text-cyan-200 hover:border-cyan-300/65"
+               href="#services">
                 آشنایی با خدمات
             </a>
         </div>
@@ -42,8 +46,10 @@
         </div>
     </div>
 
-    <div class="overflow-hidden rounded-2xl border border-violet-300/20 bg-linear-to-br from-cyan-950 via-canvas to-violet-950">
-        <img src="images/landing/software-studio.webp" alt="تصویر اکوسیستم دیجیتال ویرا با پنل‌های نرم‌افزاری و شهر دیجیتال"
+    <div
+        class="overflow-hidden rounded-2xl border border-violet-300/20 bg-linear-to-br from-cyan-950 via-canvas to-violet-950">
+        <img src="images/landing/software-studio.webp"
+             alt="تصویر اکوسیستم دیجیتال ویرا با پنل‌های نرم‌افزاری و شهر دیجیتال"
              class="block aspect-4/3 w-full object-cover object-left" />
     </div>
 </section>
@@ -55,110 +61,128 @@
 
     <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
         <!-- Service Card 1 -->
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-cyan-300/60">
-            <div class="flex flex-1 flex-col gap-3 p-5">
-                <div class="flex min-h-12 items-center gap-3">
-                    <i class="bi bi-window-stack shrink-0 text-4xl text-cyan-200 inline-flex items-center justify-center"></i>
-                    <h3 class="font-extrabold text-lg">طراحی و توسعهٔ وب‌سایت</h3>
-                </div>
-                <p class="text-sm text-muted">ساخت وب‌سایت‌های سریع و واکنش‌گرا برای معرفی خدمات، فروش یا انتشار محتوا.</p>
-                <div class="mt-auto border-t border-white/10 pt-3">
-                    <ul class="list-inside list-disc space-y-1 text-sm marker:text-cyan-300">
-                        <li>وب‌سایت شرکتی و صفحهٔ فرود</li>
-                        <li>فروشگاه اینترنتی و کاتالوگ محصول</li>
-                        <li>بهینه‌سازی سرعت و دسترس‌پذیری</li>
-                    </ul>
-                </div>
-            </div>
-        </article>
+
+        <CardService Title="طراحی و توسعهٔ وب‌سایت"
+                     Description="ساخت وب‌سایت‌های سریع و واکنش‌گرا برای معرفی خدمات، فروش یا انتشار محتوا.">
+            <Icon>
+                <i
+                class="bi bi-window-stack shrink-0 text-4xl text-cyan-200 inline-flex items-center justify-center"></i>
+            </Icon>
+
+            <Body>
+                <ul class="list-inside list-disc space-y-1 text-sm marker:text-cyan-300">
+                    <li>وب‌سایت شرکتی و صفحهٔ فرود</li>
+                    <li>فروشگاه اینترنتی و کاتالوگ محصول</li>
+                    <li>بهینه‌سازی سرعت و دسترس‌پذیری</li>
+                </ul>
+            </Body>
+        </CardService>
+
 
         <!-- Service Card 2 -->
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-violet-300/60">
+        <article
+            class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-violet-300/60">
             <div class="flex flex-1 flex-col gap-3 p-5">
                 <div class="flex min-h-12 items-center gap-3">
-                    <i class="bi bi-diagram-3 shrink-0 text-4xl text-violet-200 inline-flex items-center justify-center"></i>
+                    <i
+                    class="bi bi-diagram-3 shrink-0 text-4xl text-violet-200 inline-flex items-center justify-center"></i>
                     <h3 class="font-extrabold text-lg">توسعهٔ نرم‌افزارهای سازمانی</h3>
                 </div>
-                <p class="text-sm text-muted">یکپارچه‌سازی فرایندها و ساخت ابزارهایی برای ثبت، پیگیری و تحلیل کارهای روزمرهٔ سازمان.</p>
-                <div class="mt-auto border-t border-white/10 pt-3">
-                    <p class="mb-2 text-sm text-muted">فناوری‌های نمونه</p>
-                    <ul class="flex flex-wrap gap-2 text-xs">
-                        <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">.NET</li>
-                        <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">Blazor</li>
-                        <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">SQL Server</li>
-                    </ul>
-                </div>
-            </div>
-        </article>
+                <p class="text-sm text-muted">یکپارچه‌سازی فرایندها و ساخت ابزارهایی برای ثبت، پیگیری و تحلیل کارهای
+                    روزمرهٔ سازمان.</p>
+                    <div class="mt-auto border-t border-white/10 pt-3">
+                        <p class="mb-2 text-sm text-muted">فناوری‌های نمونه</p>
+                        <ul class="flex flex-wrap gap-2 text-xs">
+                            <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">.NET
+                            </li>
+                            <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">Blazor
+                            </li>
+                            <li class="rounded-full bg-violet-300/10 px-3 py-1 text-violet-200" lang="en" dir="ltr">SQL
+                                Server</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
 
-        <!-- Service Card 3 -->
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-orange-300/60">
-            <div class="flex flex-1 flex-col gap-3 p-5">
-                <div class="flex min-h-12 items-center gap-3">
-                    <i class="bi bi-vector-pen shrink-0 text-4xl text-orange-200 inline-flex items-center justify-center"></i>
-                    <h3 class="font-extrabold text-lg">طراحی رابط و تجربهٔ کاربری</h3>
-                </div>
-                <p class="text-sm text-muted">طراحی مسیرهای کاربر، آزمودن طرح‌ها و آماده‌سازی یک رابط خوانا برای تیم توسعه.</p>
-                <div class="mt-auto border-t border-white/10 pt-3">
-                    <ol class="grid grid-cols-3 gap-2 text-center text-xs">
-                        <li class="bg-canvas rounded-xl px-1 py-2"><strong class="font-extrabold block text-orange-200">۱</strong> پژوهش</li>
-                        <li class="bg-canvas rounded-xl px-1 py-2"><strong class="font-extrabold block text-orange-200">۲</strong> طرح اولیه</li>
-                        <li class="bg-canvas rounded-xl px-1 py-2"><strong class="font-extrabold block text-orange-200">۳</strong> آزمون</li>
-                    </ol>
-                </div>
-            </div>
-        </article>
-    </div>
-</section>
+                <!-- Service Card 3 -->
+                <article
+                    class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card flex min-w-0 flex-col overflow-hidden border-t-2 border-t-orange-300/60">
+                    <div class="flex flex-1 flex-col gap-3 p-5">
+                        <div class="flex min-h-12 items-center gap-3">
+                            <i
+                            class="bi bi-vector-pen shrink-0 text-4xl text-orange-200 inline-flex items-center justify-center"></i>
+                            <h3 class="font-extrabold text-lg">طراحی رابط و تجربهٔ کاربری</h3>
+                        </div>
+                        <p class="text-sm text-muted">طراحی مسیرهای کاربر، آزمودن طرح‌ها و آماده‌سازی یک رابط خوانا برای تیم
+                            توسعه.</p>
+                            <div class="mt-auto border-t border-white/10 pt-3">
+                                <ol class="grid grid-cols-3 gap-2 text-center text-xs">
+                                    <li class="bg-canvas rounded-xl px-1 py-2"><strong
+                                        class="font-extrabold block text-orange-200">۱</strong> پژوهش</li>
+                                        <li class="bg-canvas rounded-xl px-1 py-2"><strong
+                                            class="font-extrabold block text-orange-200">۲</strong> طرح اولیه</li>
+                                            <li class="bg-canvas rounded-xl px-1 py-2"><strong
+                                                class="font-extrabold block text-orange-200">۳</strong> آزمون</li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
 
-<!-- About Company / Bento Grid -->
-<section class="mt-12 sm:mt-16">
-    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
-        <div class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5 sm:p-7 md:col-span-2">
-            <h2 id="company-title" class="font-extrabold text-2xl sm:text-3xl">دربارهٔ ویرا وب ورنا</h2>
-            <p class="mt-3 max-w-xl text-muted">
-                در ویرا وب ورنا، طراحی تجربهٔ کاربری، توسعهٔ نرم‌افزار و آموزش برنامه‌نویسی در کنار هم قرار می‌گیرند.
-                کار را با شناخت مسئله آغاز می‌کنیم و مسیر طراحی، پیاده‌سازی و پشتیبانی را با نیاز کسب‌وکار هماهنگ می‌کنیم.
-            </p>
-            <a href="/about" class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 mt-4 border-emerald-300/25 text-sm text-emerald-200 hover:bg-emerald-300/10">
-                معرفی و راه‌های ارتباطی <i class="bi bi-arrow-left inline-flex items-center justify-center"></i>
-            </a>
-        </div>
-        <div class="overflow-hidden rounded-3xl border border-emerald-300/20 bg-linear-to-br from-emerald-950 to-panel md:col-span-2 xl:row-span-2">
-            <img src="images/about/workspace.webp" alt="تصویر همکاری تیمی و ارتباطات دیجیتال ویرا"
-                 class="block aspect-4/3 w-full object-cover object-center xl:h-full" />
-        </div>
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5">
-            <i class="bi bi-bullseye text-xl text-emerald-300 inline-flex items-center justify-center"></i>
-            <h3 class="font-extrabold mt-2 text-lg">مأموریت</h3>
-            <p class="mt-2 text-sm text-muted">ساخت نرم‌افزاری که یک مسئلهٔ مشخص را برای کاربر حل کند.</p>
-        </article>
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5">
-            <i class="bi bi-binoculars text-xl text-sky-300 inline-flex items-center justify-center"></i>
-            <h3 class="font-extrabold mt-2 text-lg">چشم‌انداز</h3>
-            <p class="mt-2 text-sm text-muted">همراهی با تیم‌ها برای توسعه و نگهداری محصول در بلندمدت.</p>
-        </article>
-        <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5 md:col-span-2">
-            <i class="bi bi-gem text-xl text-amber-300 inline-flex items-center justify-center"></i>
-            <h3 class="font-extrabold mt-2 text-lg">ارزش‌های کاری</h3>
-            <ul class="mt-3 flex flex-wrap gap-2 text-sm">
-                <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">گفت‌وگوی شفاف</li>
-                <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">تحویل مرحله‌ای</li>
-                <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">بهبود بر اساس بازخورد</li>
-            </ul>
-        </article>
-        <article class="bg-canvas rounded-3xl border border-white/10 p-5 md:col-span-2">
-            <h3 class="font-extrabold text-sm text-muted">شاخص‌های نمونهٔ آموزشی</h3>
-            <dl class="mt-3 grid grid-cols-2 gap-4">
-                <div>
-                    <dt class="text-xs text-muted">جلسهٔ بررسی تجربهٔ کاربری</dt>
-                    <dd class="text-2xl font-extrabold text-emerald-200">۱۲</dd>
-                </div>
-                <div>
-                    <dt class="text-xs text-muted">تحویل مرحله‌ای در یک فصل</dt>
-                    <dd class="text-2xl font-extrabold text-sky-200">۸</dd>
-                </div>
-            </dl>
-        </article>
-    </div>
-</section>
+                        <!-- About Company / Bento Grid -->
+                        <section class="mt-12 sm:mt-16">
+                            <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+                                <div
+                                    class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5 sm:p-7 md:col-span-2">
+                                    <h2 id="company-title" class="font-extrabold text-2xl sm:text-3xl">دربارهٔ ویرا وب ورنا</h2>
+                                    <p class="mt-3 max-w-xl text-muted">
+                                        در ویرا وب ورنا، طراحی تجربهٔ کاربری، توسعهٔ نرم‌افزار و آموزش برنامه‌نویسی در کنار هم قرار می‌گیرند.
+                                        کار را با شناخت مسئله آغاز می‌کنیم و مسیر طراحی، پیاده‌سازی و پشتیبانی را با نیاز کسب‌وکار هماهنگ
+                                        می‌کنیم.
+                                    </p>
+                                    <a href="/about"
+                                       class="inline-flex min-h-11 w-fit items-center justify-center gap-2 rounded-full border px-4 py-2 mt-4 border-emerald-300/25 text-sm text-emerald-200 hover:bg-emerald-300/10">
+                                        معرفی و راه‌های ارتباطی <i class="bi bi-arrow-left inline-flex items-center justify-center"></i>
+                                    </a>
+                                </div>
+                                <div
+                                    class="overflow-hidden rounded-3xl border border-emerald-300/20 bg-linear-to-br from-emerald-950 to-panel md:col-span-2 xl:row-span-2">
+                                    <img src="images/about/workspace.webp" alt="تصویر همکاری تیمی و ارتباطات دیجیتال ویرا"
+                                         class="block aspect-4/3 w-full object-cover object-center xl:h-full" />
+                                </div>
+                                <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5">
+                                    <i class="bi bi-bullseye text-xl text-emerald-300 inline-flex items-center justify-center"></i>
+                                    <h3 class="font-extrabold mt-2 text-lg">مأموریت</h3>
+                                    <p class="mt-2 text-sm text-muted">ساخت نرم‌افزاری که یک مسئلهٔ مشخص را برای کاربر حل کند.</p>
+                                </article>
+                                <article class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5">
+                                    <i class="bi bi-binoculars text-xl text-sky-300 inline-flex items-center justify-center"></i>
+                                    <h3 class="font-extrabold mt-2 text-lg">چشم‌انداز</h3>
+                                    <p class="mt-2 text-sm text-muted">همراهی با تیم‌ها برای توسعه و نگهداری محصول در بلندمدت.</p>
+                                </article>
+                                <article
+                                    class="rounded-3xl border border-white/8 bg-linear-to-br from-raised to-panel to-80% shadow-card p-5 md:col-span-2">
+                                    <i class="bi bi-gem text-xl text-amber-300 inline-flex items-center justify-center"></i>
+                                    <h3 class="font-extrabold mt-2 text-lg">ارزش‌های کاری</h3>
+                                    <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+                                        <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">گفت‌وگوی شفاف</li>
+                                        <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">تحویل مرحله‌ای</li>
+                                        <li class="rounded-full bg-amber-300/10 px-3 py-1 text-amber-200">بهبود بر اساس بازخورد</li>
+                                    </ul>
+                                </article>
+                                <article class="bg-canvas rounded-3xl border border-white/10 p-5 md:col-span-2">
+                                    <h3 class="font-extrabold text-sm text-muted">شاخص‌های نمونهٔ آموزشی</h3>
+                                    <dl class="mt-3 grid grid-cols-2 gap-4">
+                                        <div>
+                                            <dt class="text-xs text-muted">جلسهٔ بررسی تجربهٔ کاربری</dt>
+                                            <dd class="text-2xl font-extrabold text-emerald-200">۱۲</dd>
+                                        </div>
+                                        <div>
+                                            <dt class="text-xs text-muted">تحویل مرحله‌ای در یک فصل</dt>
+                                            <dd class="text-2xl font-extrabold text-sky-200">۸</dd>
+                                        </div>
+                                    </dl>
+                                </article>
+                            </div>
+                        </section>
