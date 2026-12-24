@@ -8,7 +8,6 @@
     <OverrideHtmlAssetPlaceholders>true</OverrideHtmlAssetPlaceholders>
     <StaticWebAssetSpaFallbackEnabled>true</StaticWebAssetSpaFallbackEnabled>
     <WasmEnableHotReload>false</WasmEnableHotReload>
-    <EnableHotReloadInRuntimeConfigDevFile>false</EnableHotReloadInRuntimeConfigDevFile>
   </PropertyGroup>
 
   <ItemGroup>
@@ -20,7 +19,9 @@
     <BootstrapIconFont Include="node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2;node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff" />
     <Content Remove="wwwroot/css/tailwind.css;wwwroot/css/fonts/bootstrap-icons.woff2;wwwroot/css/fonts/bootstrap-icons.woff;wwwroot/icons/bootstrap-icons.LICENSE.txt" />
     <Content Include="wwwroot/css/tailwind.css;wwwroot/css/fonts/bootstrap-icons.woff2;wwwroot/css/fonts/bootstrap-icons.woff;wwwroot/icons/bootstrap-icons.LICENSE.txt" Watch="false" />
-    <Watch Include="Styles/tailwind.css" />
+    <!-- index.html is a Tailwind source and needs a build when its classes change. -->
+    <Content Update="wwwroot/index.html" Watch="false" />
+    <Watch Include="Styles/tailwind.css;wwwroot/index.html" />
   </ItemGroup>
 
   <Target Name="BuildFrontendAssets"

@@ -1,7 +1,12 @@
 import { execFile, spawn } from "node:child_process";
 
 const watcher = spawn("dotnet", ["watch", "--no-hot-reload", "--non-interactive", "run", ...process.argv.slice(2)], {
-    env: { ...process.env, DOTNET_WATCH_SUPPRESS_BROWSER_REFRESH: "1" },
+    env: {
+        ...process.env,
+        // Windows file notifications can overflow while the build updates generated assets.
+        DOTNET_USE_POLLING_FILE_WATCHER: process.env.DOTNET_USE_POLLING_FILE_WATCHER
+            ?? (process.platform === "win32" ? "1" : undefined)
+    },
     stdio: ["ignore", "inherit", "inherit"],
     windowsHide: true
 });
